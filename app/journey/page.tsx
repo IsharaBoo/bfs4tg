@@ -6,8 +6,15 @@ import Link from "next/link"
 export default function JourneyPage() {
   const containerRef = useRef<HTMLDivElement>(null)
   const [scrollY, setScrollY] = useState(0)
+  const [mounted, setMounted] = useState(false)
 
   useEffect(() => {
+    setMounted(true)
+  }, [])
+
+  useEffect(() => {
+    if (!mounted) return
+
     const handleScroll = () => {
       if (containerRef.current) {
         setScrollY(window.scrollY)
@@ -16,7 +23,7 @@ export default function JourneyPage() {
 
     window.addEventListener("scroll", handleScroll)
     return () => window.removeEventListener("scroll", handleScroll)
-  }, [])
+  }, [mounted])
 
   const chapters = [
     {
@@ -50,6 +57,10 @@ export default function JourneyPage() {
   ]
 
   const getChapterVisibility = (index: number) => {
+    if (!mounted || typeof window === "undefined") {
+      return { opacity: 0.3, scale: 0.9, brightness: 0.3 }
+    }
+
     const viewportHeight = window.innerHeight
     const chapterElements = containerRef.current?.querySelectorAll(".chapter-item")
     if (!chapterElements || !chapterElements[index]) return { opacity: 0.3, scale: 0.9, brightness: 0.3 }
