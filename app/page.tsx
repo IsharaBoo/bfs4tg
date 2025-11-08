@@ -62,7 +62,7 @@ export default function HomePage() {
 
       <div className="fixed right-32 md:right-48 bottom-24 md:bottom-32 z-30" style={{ transform: "rotate(-15deg)" }}>
         <img
-          src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Blue%20and%20Red%20Illustration%20Home%20Page%20Website%20Prototype%20%283%29-XgGc4p4GSLfUWWaPndNtjtak4RjHaH.png"
+          src="/kiss-mark.png"
           alt="Kiss mark"
           className="w-64 md:w-80 lg:w-96 filter drop-shadow-[0_10px_40px_rgba(139,69,94,0.6)]"
         />

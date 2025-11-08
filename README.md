@@ -1,30 +1,54 @@
-# Website homepage recreation
+# BFF4Ever
 
-*Automatically synced with your [v0.app](https://v0.app) deployments*
-
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/isharar-1127s-projects/v0-bff)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.app-black?style=for-the-badge)](https://v0.app/chat/oPQhk24s3Mc)
+A custom Next.js experience celebrating lifelong friendship. The site blends bold typography, interactive photo galleries, playlists, and personal stories into a single scrolling homepage.
 
 ## Overview
 
-This repository will stay in sync with your deployed chats on [v0.app](https://v0.app).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.app](https://v0.app).
+- Built with **Next.js 16** and **React 19**
+- Styled using Tailwind CSS and custom animations
+- All assets (photos, icons, playlists) are hosted locally in the `public/` directory
 
-## Deployment
+## Features
 
-Your project is live at:
+1. **Interactive gallery** – hover and modal effects emphasize shared memories.
+2. **Themed navigation** – quick access to Journey, Music, and Letter sections.
+3. **Lightweight glitter overlay** – subtle ambient animation applied globally.
 
-**[https://vercel.com/isharar-1127s-projects/v0-bff](https://vercel.com/isharar-1127s-projects/v0-bff)**
+## Getting Started
 
-## Build your app
+### Prerequisites
+- Node.js 18+
+- pnpm (recommended) or npm/yarn
 
-Continue building your app on:
+### Installation
+```bash
+pnpm install
+```
 
-**[https://v0.app/chat/oPQhk24s3Mc](https://v0.app/chat/oPQhk24s3Mc)**
+### Development server
+```bash
+pnpm dev
+```
+The app runs on [http://localhost:3000](http://localhost:3000) by default.
 
-## How It Works
+### Production build
+```bash
+pnpm build
+pnpm start
+```
 
-1. Create and modify your project using [v0.app](https://v0.app)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+## Project Structure
+```text
+app/            # Next.js App Router pages/layouts
+components/     # Reusable UI components
+public/         # Images and static assets
+styles/         # Global styles
+```
+
+## Customization Tips
+- Replace images in `public/` with your own friendship photos.
+- Update copy in the relevant pages under `app/`.
+- Adjust colors/animations via Tailwind config or component classes.
+
+## License
+This project is provided as-is for personal use. Adapt and share with your favorite people.
